@@ -1,0 +1,14 @@
+pandas
+jira
+cryptography
+gspread
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+streamlit
+numpy
+tqdm
+slack_sdk
+beautifulsoup4
+customtkinter
+pyinstaller
